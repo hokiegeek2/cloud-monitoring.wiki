@@ -13,7 +13,6 @@ arkouda_number_of_requests_per_command{command='connect'} * 2
 
 Reduction Queries
 
-Sum of Metrics
 ```
 sum(arkouda_number_of_requests_per_command)
 avg(arkouda_response_times_per_command{command='create'})
