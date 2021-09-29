@@ -24,6 +24,7 @@ Joins Across 2..n Metrics
 
 ```
 {__name__=~"arkouda_response_times_per_command|arkouda_reported_timestamp"}
+{__name__=~"arkouda_response_times_per_command|arkouda_reported_timestamp",arkouda_server_name="hokiegeek2"}
 ```
 
 Potpourri
